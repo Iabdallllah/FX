@@ -1,7 +1,5 @@
 # Gym Membership System (JavaFX + Oracle DB)
 
-JavaFX desktop application built following the CS 207 / section style (`Sheet7_db.java`, `Sec6_db.java`, `SignInForm.java`).
-
 ## Project Structure
 
 - `src/gym_system/dbConn.java`: Oracle JDBC connection helper (`DBConnection()`).
